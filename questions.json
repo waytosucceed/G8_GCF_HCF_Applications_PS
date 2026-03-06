@@ -1,0 +1,158 @@
+{
+  "heading": "G8_GCF/HCF Applications",
+  "topics": [
+    {
+      "heading": "GCF/HCF Applications",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "A store wants to prepare identical gift boxes using 420 chocolates, 630 candies, and 840 toffees.<br> What is the maximum number of gift boxes that can be made?"
+    ],
+    "options": [
+      { "text": "105" },
+      { "text": "210" },
+      { "text": "215" },
+      { "text": "420" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Sophia has two bags of flour weighing 135 kg and 180 kg. <br>What is the greatest weight that can measure both bags exactly?"
+    ],
+    "options": [
+      { "text": "45 kg" },
+      { "text": "30 kg" },
+      { "text": "25 kg" },
+      { "text": "10 kg" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Emma has 48 notebooks and 72 pens. She wants to divide them into the maximum number of equal groups, with the same number of items in each group.<br> How many groups can she make?"
+    ],
+    "options": [
+      { "text": "12" },
+      { "text": "16" },
+      { "text": "24" },
+      { "text": "36" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Three friends Liam, Noah, and Oliver have 96, 144, and 192 marbles respectively. They want to pack them into boxes with the same number of marbles.<br> What is the maximum number of marbles per box?"
+    ],
+    "options": [
+      { "text": "24" },
+      { "text": "32" },
+      { "text": "42" },
+      { "text": "48" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Two wooden planks are 252 cm and 378 cm long. What is the greatest possible length into which both planks can be cut without any remainder?"
+    ],
+    "options": [
+      { "text": "42 cm" },
+      { "text": "63 cm" },
+      { "text": "84 cm" },
+      { "text": "126 cm" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Two tanks contain 1,050 liters and 1,400 liters of water. What is the maximum capacity of a container that can measure both quantities exactly?"
+    ],
+    "options": [
+      { "text": "175 L" },
+      { "text": "350 L" },
+      { "text": "700 L" },
+      { "text": "1050 L" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "A teacher has 120 pencils, 180 erasers, and 300 sharpeners. She wants to distribute them equally among the greatest number of students.<br> How many students can receive them?"
+    ],
+    "options": [
+      { "text": "30" },
+      { "text": "60" },
+      { "text": "90" },
+      { "text": "120" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "A rectangular hall has dimensions 720 cm, 480 cm, and 960 cm. What is the longest measuring rod that can measure all three exactly?"
+    ],
+    "options": [
+      { "text": "240 cm" },
+      { "text": "160 cm" },
+      { "text": "140 cm" },
+      { "text": "480 cm" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Three ropes of lengths 180 cm, 300 cm, and 420 cm are cut into equal size pieces of maximum length.<br> How many total pieces will be obtained?"
+    ],
+    "options": [
+      { "text": "8" },
+      { "text": "10" },
+      { "text": "12" },
+      { "text": "15" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "A teacher has 96 pencils, 144 erasers, and 192 sharpeners. She wants to distribute them equally among the greatest number of students.<br> How many erasers will each student get?"
+    ],
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "24" },
+      { "text": "48" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "A teacher has 96 pencils, 144 erasers, and 192 sharpeners. She wants to distribute them equally among the greatest number of students.<br>How many sharpeners will each student get?"
+    ],
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "48" }
+    ],
+    "answer": 2
+  }
+
+]
+
+
+
+
+    }
+  ]
+}
